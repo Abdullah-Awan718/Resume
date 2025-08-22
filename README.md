@@ -62,5 +62,5 @@ Passionate about **network security, cloud networking, and automation**, with a 
 <h2 align="center">🌐 Connect With Me</h2>  
 
 - 🔗 <a href="https://www.linkedin.com/in/abdullah-awan-42591a282/">LinkedIn</a>  
-- ✉️ **Email**: abdullahawan9377@gmail.com  
+- ✉️ **Email**: <a href="mailto:muhammadabdullah192168@gmail.com">muhammadabdullah192168@gmail.com</a> 
 - 📞 **Phone**: +92 321 7181985  
